@@ -143,7 +143,7 @@ public class DartBackgroundExecutor: BackgroundExecutor {
                     withEntrypoint: dartCallbackInfo.callbackName,
                     libraryURI: dartCallbackInfo.callbackLibraryPath)
                 
-                SwiftAwesomeNotificationsPlugin
+                AwesomeNotificationsPlugin
                     .flutterRegistrantCallback?(self.backgroundEngine!)
                 
                 DartAwesomeNotificationsExtension.setRegistrar(flutterEngine: backgroundEngine)

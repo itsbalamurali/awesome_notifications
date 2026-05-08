@@ -9,7 +9,7 @@ A complete solution to create Local Notifications and Push Notifications, throug
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Carda.me' => 'contact@carda.me' }
   s.source           = { :path => '.' }
-  s.source_files     = 'Classes/**/*'
+  s.source_files     = 'awesome_notifications/Sources/awesome_notifications/**/*.swift'
   s.static_framework = true
   s.dependency 'Flutter'
   s.dependency 'IosAwnCore', '~> 0.11.0'
@@ -17,7 +17,7 @@ A complete solution to create Local Notifications and Push Notifications, throug
 
   # Flutter.framework does not contain a i386 slice. Only x86_64 simulators are supported.
   s.pod_target_xcconfig = {
-    'DEFINES_MODULE' => 'NO',
+    'DEFINES_MODULE' => 'YES',
     'ENABLE_BITCODE' => 'NO',
     'BUILD_LIBRARY_FOR_DISTRIBUTION' => 'NO',
     'APPLICATION_EXTENSION_API_ONLY' => 'NO',
